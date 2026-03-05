@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SMCC-CCIS Week 2025 – Campus Event</title>
+  <link rel="icon" href="images/event-icon.png">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+      background-color: #f9f9f9;
+    }
+    header, nav, section, article, aside, footer {
+      padding: 20px;
+    }
+    header {
+      background-color: #008000;
+      color: #fff;
+      text-align: center;
+    }
+    nav {
+      background-color: #e6e6e6;
+      text-align: center;
+    }
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #004080;
+      font-weight: bold;
+    }
+    .card {
+      background-color: #fff;
+      padding: 15px;
+      margin: 10px 0;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      border-radius: 8px;
+    }
+    #hero {
+      text-align: center;
+    }
+    button {
+      padding: 10px 20px;
+      background-color: #004080;
+      color: #fff;
+      border: none;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+    button:hover {
+      background-color: #0066cc;
+    }
+    iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    footer {
+      background-color: #004080;
+      color: #fff;
+      text-align: center;
+    }
+    /* Responsive Design */
+    @media (max-width: 600px) {
+      .card {
+        font-size: 14px;
+      }
+      nav a {
+        display: block;
+        margin-bottom: 8px;
+      }
+      samp a {
+        font-size: 14px;
+        word-break: break-all;
+      }
+    }
+    /* Side-by-side HTML/XHTML */
+    .side-by-side {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .side-by-side div {
+      flex: 1 1 45%;
+      background: #e6f0ff;
+      padding: 10px;
+      border-radius: 5px;
+    }
+    .side-by-side h3 {
+      text-align: center;
+    }
+    /* Responsive iframe container */
+    .responsive-iframe {
+      position: relative;
+      padding-bottom: 56.25%;
+      height: 0;
+      overflow: hidden;
+    }
+    .responsive-iframe iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+  </style>
+</head>
+<body>
+
+ <header id="hero">
+  <img src="download.png" alt="SMCC-CCIS Week 2025Banner" style="float: left; width: 120px; height: auto; margin-right: 15px; margin-bottom: 10px;">
+    <h1>SMCC-CCIS Week 2025 🎉</h1>
+    <p>Celebrating Technology, Innovation & Learning 📚</p>
+  </header>
+
+  <!-- Navigation -->
+  <nav>
+    <a href="#Event">Event</a>
+    <a href="#schedule">Schedule</a>
+    <a href="#location">Location</a>
+    <a href="#faq">FAQ</a>
+    <a href="#techdemo">Tech Demo</a>
+  </nav>
+
+  
+  <section>
+
+    
+    <article id="Event" class="card">
+      <h2>About the Event</h2>
+      <p>SMCC-CCIS Week 2025 is a week-long celebration highlighting the achievements and innovations of our students. &hearts; ★</p>
+    </article>
+
+    
+    <article class="card">
+      <h2>Event Highlights</h2>
+      <ul>
+        <li>🏆 Coding Competition</li>
+        <li>🎓 Tech Talks</li>
+        <li>🎉 Fun Games & Activities</li>
+      </ul>
+    </article>
+
+   
+   <div id="schedule" class="card">
+  <h2>Schedule</h2>
+
+  <h3>Day 1</h3>
+  <ul>
+    <li>7:00 AM: Opening Program</li>
+    <li>8:00 AM: Cheer and Yells Competition</li>
+    <li>10:00 AM: Running Man Challenge</li>
+    <li>10:00 AM – 5:00 PM: E-Games and Academic Contest</li>
+  </ul>
+
+  <h3>Day 2</h3>
+  <ul>
+    <li>8:00 AM: Star-up Seminar and Pitching Contest</li>
+    <li>1:00 PM: Capture the Flag Competition & Recognition of Outstanding Students</li>
+  </ul>
+
+  <h3>Day 3</h3>
+  <ul>
+    <li>6:00 AM: Fun Run</li>
+    <li>8:00 AM: Zumba Session</li>
+    <li>8:30 AM: Parlor Games</li>
+    <li>4:30 PM: Innovators Night (closing Program & Socials)</li>
+  </ul>
+
+</div>
+
+    
+    <div id="location" class="card">
+      <h2>Venue Map</h2>
+      <div class="responsive-iframe">
+        <iframe 
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3865.5619202843586!2d125.34014002943941!3d8.987483745466836!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3301ca2f04581cbb%3A0xe4e2656c7835d5f2!2sSaint%20Michael%20College%20of%20Caraga!5e1!3m2!1sen!2sph!4v1772716394246!5m2!1sen!2sph" 
+          allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+    </div>
+
+    <!-- FAQ Toggle -->
+    <div id="faq" class="card">
+      <h2>Frequently Asked Questions</h2>
+      <button onclick="toggleFAQ()">Show/Hide FAQ</button>
+      <div id="faq-content" style="display:none; margin-top:10px;">
+        <p>Q1: Who can join? <br> A: All students of SMCC are welcome!</p>
+        <p>Q2: How to register? <br> A: Fill out the registration form online.</p>
+      </div>
+    </div>
+
+    <!-- Tech Demo -->
+    <aside id="techdemo" class="card">
+      <h2>Tech Demo</h2>
+      <pre><code>npm install smcc-ccisweek
+cd smcc-ccisweek
+npm start
+</code></pre>
+      <p>Press <kbd>Ctrl + Shift + P</kbd> to open the command palette in VS Code.</p>
+      <p>Sample output: 
+        <samp>
+          <a href="http://127.0.0.1:5501/index.html#" target="_blank">http://127.0.0.1:5501/index.html#</a>
+        </samp>
+      </p>
+    </aside>
+
+    <!-- HTML vs XHTML Side-by-Side -->
+    <div class="card">
+      <h2>HTML vs XHTML Example</h2>
+      <div class="side-by-side">
+        <div>
+          <h3>HTML</h3>
+          <pre><code>&lt;img src="images/banner.jpg" alt="Event Banner"&gt;
+&lt;p&gt;Welcome to SMCC-CCIS Week 2025!&lt;/p&gt;
+          </code></pre>
+        </div>
+        <div>
+          <h3>XHTML</h3>
+          <pre><code>&lt;img src="images/banner.jpg" alt="Event Banner" /&gt;
+&lt;p&gt;Welcome to SMCC-CCIS Week 2025!&lt;/p&gt;
+          </code></pre>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 SMCC - CCIS. All rights reserved.</p>
+    <p>Follow us: <a href="https://beeg.com/-0756229563107894" target="_blank">✓ Facebook</a> 
+    <p>★ &hearts; 🎓 🎉</p>
+  </footer>
+
+  <!-- JavaScript -->
+  <script>
+    function toggleFAQ() {
+      const faq = document.getElementById('faq-content');
+      faq.style.display = (faq.style.display === "none") ? "block" : "none";
+    }
+  </script>
+</body>
+</html>
